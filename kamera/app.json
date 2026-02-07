@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Mood Camera",
+    "slug": "mood-camera",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android"
+    ],
+    "description": "AI Mood Camera — capture a face and detect emotion",
+    "android": {
+      "package": "com.yourcompany.moodcamera",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "05138155-9332-414e-aa8f-ddbb417e91ed"
+      }
+    }
+  }
+}

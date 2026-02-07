@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+.vscode/
+android/
+ios/
+*.log
+.DS_Store
+.eas/
